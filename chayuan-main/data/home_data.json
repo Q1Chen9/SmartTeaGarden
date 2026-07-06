@@ -1,0 +1,98 @@
+{
+  "records": [
+    { "category": "env-health", "name": "整体健康分", "value": "87", "unit": "分", "type": "number" },
+    { "category": "env-health", "name": "环境健康分", "value": "92", "unit": "分", "type": "number" },
+    { "category": "env-health", "name": "生产健康分", "value": "85", "unit": "分", "type": "number" },
+    { "category": "env-health", "name": "销售健康分", "value": "84", "unit": "分", "type": "number" },
+
+    { "category": "tea-indicators", "name": "茶园面积", "value": "8,520", "unit": "亩", "type": "text" },
+    { "category": "tea-indicators", "name": "预测产量", "value": "65.8", "unit": "吨", "type": "text" },
+    { "category": "tea-indicators", "name": "预测产值", "value": "4,326", "unit": "万", "type": "text" },
+    { "category": "tea-indicators", "name": "农户数量", "value": "1,248", "unit": "户", "type": "text" },
+
+    { "category": "tea-sales", "name": "总销售额", "value": "2,456.8", "unit": "万元", "type": "text" },
+    { "category": "tea-sales", "name": "客单价", "value": "186.5", "unit": "元", "type": "text" },
+    { "category": "tea-sales", "name": "订单量", "value": "13,576", "unit": "个", "type": "text" },
+    { "category": "tea-sales", "name": "转化率", "value": "12.8", "unit": "%", "type": "text" },
+
+    { "category": "tea-variety", "name": "龙井", "value": "35", "unit": "%", "type": "number" },
+    { "category": "tea-variety", "name": "碧螺春", "value": "20", "unit": "%", "type": "number" },
+    { "category": "tea-variety", "name": "铁观音", "value": "15", "unit": "%", "type": "number" },
+    { "category": "tea-variety", "name": "毛峰", "value": "18", "unit": "%", "type": "number" },
+    { "category": "tea-variety", "name": "其他", "value": "12", "unit": "%", "type": "number" },
+
+    { "category": "tea-age", "name": "1-5年", "value": "25", "unit": "%", "type": "number" },
+    { "category": "tea-age", "name": "6-10年", "value": "35", "unit": "%", "type": "number" },
+    { "category": "tea-age", "name": "11-15年", "value": "30", "unit": "%", "type": "number" },
+    { "category": "tea-age", "name": "16年以上", "value": "10", "unit": "%", "type": "number" },
+
+    { "category": "tea-harvest-pick", "name": "当日采摘量", "value": "425", "unit": "kg", "type": "text" },
+    { "category": "tea-harvest-pick", "name": "目标完成率", "value": "85", "unit": "%", "type": "number" },
+    { "category": "tea-harvest-pick", "name": "采摘人员", "value": "48", "unit": "人", "type": "text" },
+
+    { "category": "tea-harvest-production", "name": "生产加工量", "value": "380", "unit": "kg", "type": "text" },
+    { "category": "tea-harvest-production", "name": "转化率", "value": "76", "unit": "%", "type": "number" },
+    { "category": "tea-harvest-production", "name": "生产批次", "value": "6", "unit": "批", "type": "text" },
+
+    { "category": "tea-harvest-package", "name": "包装量", "value": "290", "unit": "kg", "type": "text" },
+    { "category": "tea-harvest-package", "name": "包装率", "value": "68", "unit": "%", "type": "number" },
+    { "category": "tea-harvest-package", "name": "成品数量", "value": "580", "unit": "盒", "type": "text" },
+
+    { "category": "tea-harvest-summary", "name": "今日产量", "value": "290", "unit": "kg", "type": "text" },
+    { "category": "tea-harvest-summary", "name": "同比增长", "value": "12.5", "unit": "%", "type": "number" },
+    { "category": "tea-harvest-summary", "name": "发货准备", "value": "350", "unit": "盒", "type": "text" },
+
+    { "category": "tea-channels", "name": "淘宝", "value": "38", "unit": "%", "type": "number" },
+    { "category": "tea-channels", "name": "京东", "value": "26", "unit": "%", "type": "number" },
+    { "category": "tea-channels", "name": "小红书", "value": "15", "unit": "%", "type": "number" },
+    { "category": "tea-channels", "name": "拼多多", "value": "12", "unit": "%", "type": "number" },
+    { "category": "tea-channels", "name": "其他", "value": "9", "unit": "%", "type": "number" },
+
+    { "category": "tea-regions", "name": "浙江", "value": "42", "unit": "%", "type": "number" },
+    { "category": "tea-regions", "name": "上海", "value": "18", "unit": "%", "type": "number" },
+    { "category": "tea-regions", "name": "江苏", "value": "12", "unit": "%", "type": "number" },
+    { "category": "tea-regions", "name": "北京", "value": "8", "unit": "%", "type": "number" },
+    { "category": "tea-regions", "name": "广东", "value": "6", "unit": "%", "type": "number" },
+    { "category": "tea-regions", "name": "福建", "value": "4", "unit": "%", "type": "number" },
+    { "category": "tea-regions", "name": "安徽", "value": "3", "unit": "%", "type": "number" },
+    { "category": "tea-regions", "name": "山东", "value": "2", "unit": "%", "type": "number" },
+    { "category": "tea-regions", "name": "四川", "value": "2", "unit": "%", "type": "number" },
+    { "category": "tea-regions", "name": "其他", "value": "3", "unit": "%", "type": "number" },
+
+    { "category": "tea-inventory", "name": "特级", "value": "320", "unit": "kg", "type": "text" },
+    { "category": "tea-inventory", "name": "一级", "value": "450", "unit": "kg", "type": "text" },
+    { "category": "tea-inventory", "name": "二级", "value": "380", "unit": "kg", "type": "text" },
+    { "category": "tea-inventory", "name": "三级", "value": "130", "unit": "kg", "type": "text" },
+
+    { "category": "tea-inventory-boxes", "name": "特级", "value": "160", "unit": "盒", "type": "text" },
+    { "category": "tea-inventory-boxes", "name": "一级", "value": "225", "unit": "盒", "type": "text" },
+    { "category": "tea-inventory-boxes", "name": "二级", "value": "190", "unit": "盒", "type": "text" },
+    { "category": "tea-inventory-boxes", "name": "三级", "value": "65", "unit": "盒", "type": "text" },
+
+    { "category": "tea-inventory-summary", "name": "总库存量", "value": "1280", "unit": "kg", "type": "text" },
+    { "category": "tea-inventory-summary", "name": "预计可售", "value": "28", "unit": "天", "type": "text" },
+
+    { "category": "tea-reviews-stars", "name": "stars_1", "value": "15", "unit": "次", "type": "number" },
+    { "category": "tea-reviews-stars", "name": "stars_2", "value": "32", "unit": "次", "type": "number" },
+    { "category": "tea-reviews-stars", "name": "stars_3", "value": "89", "unit": "次", "type": "number" },
+    { "category": "tea-reviews-stars", "name": "stars_4", "value": "186", "unit": "次", "type": "number" },
+    { "category": "tea-reviews-stars", "name": "stars_5", "value": "324", "unit": "次", "type": "number" },
+
+    { "category": "tea-reviews-keywords", "name": "包装", "value": "28", "unit": "次", "type": "number", "sentiment": "negative" },
+    { "category": "tea-reviews-keywords", "name": "味道淡", "value": "23", "unit": "次", "type": "number", "sentiment": "negative" },
+    { "category": "tea-reviews-keywords", "name": "发货慢", "value": "19", "unit": "次", "type": "number", "sentiment": "negative" },
+    { "category": "tea-reviews-keywords", "name": "破损", "value": "15", "unit": "次", "type": "number", "sentiment": "negative" },
+    { "category": "tea-reviews-keywords", "name": "价格高", "value": "12", "unit": "次", "type": "number", "sentiment": "negative" },
+    { "category": "tea-reviews-keywords", "name": "不新鲜", "value": "9", "unit": "次", "type": "number", "sentiment": "negative" },
+    { "category": "tea-reviews-keywords", "name": "品质好", "value": "156", "unit": "次", "type": "number", "sentiment": "positive" },
+    { "category": "tea-reviews-keywords", "name": "香味浓", "value": "128", "unit": "次", "type": "number", "sentiment": "positive" },
+    { "category": "tea-reviews-keywords", "name": "性价比", "value": "94", "unit": "次", "type": "number", "sentiment": "positive" },
+
+    { "category": "tea-hot-topics", "name": "春茶新品上市引关注", "value": "2.8", "unit": "万", "type": "number", "source": "微博", "trend": "15.2" },
+    { "category": "tea-hot-topics", "name": "龙井茶加工工艺分享", "value": "1.9", "unit": "万", "type": "number", "source": "知乎", "trend": "8.6" },
+    { "category": "tea-hot-topics", "name": "茶叶保存方法讨论", "value": "1.5", "unit": "万", "type": "number", "source": "小红书", "trend": "12.3" },
+    { "category": "tea-hot-topics", "name": "有机茶园认证话题", "value": "1.2", "unit": "万", "type": "number", "source": "抖音", "trend": "6.9" },
+    { "category": "tea-hot-topics", "name": "茶文化传承讨论", "value": "0.9", "unit": "万", "type": "number", "source": "百度", "trend": "-2.1" },
+    { "category": "tea-hot-topics", "name": "品茶技巧分享", "value": "0.7", "unit": "万", "type": "number", "source": "淘宝", "trend": "4.5" }
+  ]
+}

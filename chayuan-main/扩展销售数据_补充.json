@@ -1,0 +1,214 @@
+[
+  {
+    "category": "tea-sales-product",
+    "product_name": "西湖龙井(经典)",
+    "sales_quantity": 980,
+    "sales_amount": 147000.00,
+    "region": "全国",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-product",
+    "product_name": "碧螺春(春茶)",
+    "sales_quantity": 760,
+    "sales_amount": 106400.00,
+    "region": "全国",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-product",
+    "product_name": "铁观音(清香)",
+    "sales_quantity": 620,
+    "sales_amount": 80600.00,
+    "region": "全国",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-region",
+    "product_name": "综合",
+    "sales_quantity": 3200,
+    "sales_amount": 480000.00,
+    "region": "华东",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-region",
+    "product_name": "综合",
+    "sales_quantity": 2850,
+    "sales_amount": 399000.00,
+    "region": "华南",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-region",
+    "product_name": "综合",
+    "sales_quantity": 2100,
+    "sales_amount": 273000.00,
+    "region": "华北",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-region",
+    "product_name": "综合",
+    "sales_quantity": 1850,
+    "sales_amount": 240500.00,
+    "region": "华中",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-region",
+    "product_name": "综合",
+    "sales_quantity": 1650,
+    "sales_amount": 214500.00,
+    "region": "西南",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-region",
+    "product_name": "综合",
+    "sales_quantity": 1420,
+    "sales_amount": 184600.00,
+    "region": "西北",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-region",
+    "product_name": "综合",
+    "sales_quantity": 1280,
+    "sales_amount": 166400.00,
+    "region": "东北",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-trend",
+    "product_name": "西湖龙井趋势",
+    "sales_quantity": 820,
+    "sales_amount": 123000.00,
+    "region": "全国",
+    "channel": "综合",
+    "sale_date": "2024-08-01"
+  },
+  {
+    "category": "tea-sales-trend",
+    "product_name": "西湖龙井趋势",
+    "sales_quantity": 890,
+    "sales_amount": 133500.00,
+    "region": "全国",
+    "channel": "综合",
+    "sale_date": "2024-09-01"
+  },
+  {
+    "category": "tea-sales-trend",
+    "product_name": "西湖龙井趋势",
+    "sales_quantity": 960,
+    "sales_amount": 144000.00,
+    "region": "全国",
+    "channel": "综合",
+    "sale_date": "2024-10-01"
+  },
+  {
+    "category": "tea-sales-trend",
+    "product_name": "西湖龙井趋势",
+    "sales_quantity": 1020,
+    "sales_amount": 153000.00,
+    "region": "全国",
+    "channel": "综合",
+    "sale_date": "2024-11-01"
+  },
+  {
+    "category": "tea-sales-trend",
+    "product_name": "西湖龙井趋势",
+    "sales_quantity": 1080,
+    "sales_amount": 162000.00,
+    "region": "全国",
+    "channel": "综合",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-channel",
+    "product_name": "线下门店销量",
+    "sales_amount": 190000,
+    "sales_quantity": 950,
+    "channel": "线下门店",
+    "region": "全国",
+    "sale_date": "2024-12-01",
+    "unit_price": 200,
+    "repurchase_rate": 45.8
+  },
+  {
+    "category": "tea-sales-channel",
+    "product_name": "微信小程序销量",
+    "sales_amount": 185000,
+    "sales_quantity": 1050,
+    "channel": "微信小程序",
+    "region": "全国",
+    "sale_date": "2024-12-01",
+    "unit_price": 176,
+    "repurchase_rate": 41.2
+  },
+  {
+    "category": "tea-sales-channel",
+    "product_name": "快手销量",
+    "sales_amount": 168000,
+    "sales_quantity": 1120,
+    "channel": "快手",
+    "region": "全国",
+    "sale_date": "2024-12-01",
+    "unit_price": 150,
+    "repurchase_rate": 29.8
+  },
+  {
+    "category": "tea-sales-channel",
+    "product_name": "B站销量",
+    "sales_amount": 142000,
+    "sales_quantity": 710,
+    "channel": "B站",
+    "region": "全国",
+    "sale_date": "2024-12-01",
+    "unit_price": 200,
+    "repurchase_rate": 35.6
+  },
+  {
+    "category": "tea-sales-channel",
+    "product_name": "天猫销量",
+    "sales_amount": 298000,
+    "sales_quantity": 1860,
+    "channel": "天猫",
+    "region": "全国",
+    "sale_date": "2024-12-01",
+    "unit_price": 160,
+    "repurchase_rate": 44.3
+  },
+  {
+    "category": "tea-sales-channel",
+    "product_name": "唯品会销量",
+    "sales_amount": 125000,
+    "sales_quantity": 830,
+    "channel": "唯品会",
+    "region": "全国",
+    "sale_date": "2024-12-01",
+    "unit_price": 151,
+    "repurchase_rate": 32.1
+  },
+  {
+    "category": "tea-sales-channel",
+    "product_name": "苏宁易购销量",
+    "sales_amount": 156000,
+    "sales_quantity": 975,
+    "channel": "苏宁易购",
+    "region": "全国",
+    "sale_date": "2024-12-01",
+    "unit_price": 160,
+    "repurchase_rate": 36.8
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "groups": [
+    {
+      "name": "warning",
+      "type": "com.chayuan.backend.config.WarningSettings",
+      "sourceType": "com.chayuan.backend.config.WarningSettings"
+    },
+    {
+      "name": "warning.warning-thresholds",
+      "type": "com.chayuan.backend.config.WarningSettings$Thresholds",
+      "sourceType": "com.chayuan.backend.config.WarningSettings",
+      "sourceMethod": "getWarningThresholds()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "warning.notification-rules",
+      "type": "java.util.List<com.chayuan.backend.config.WarningSettings$Rule>",
+      "sourceType": "com.chayuan.backend.config.WarningSettings"
+    },
+    {
+      "name": "warning.warning-thresholds.critical",
+      "type": "java.lang.Integer",
+      "sourceType": "com.chayuan.backend.config.WarningSettings$Thresholds"
+    },
+    {
+      "name": "warning.warning-thresholds.high",
+      "type": "java.lang.Integer",
+      "sourceType": "com.chayuan.backend.config.WarningSettings$Thresholds"
+    },
+    {
+      "name": "warning.warning-thresholds.medium",
+      "type": "java.lang.Integer",
+      "sourceType": "com.chayuan.backend.config.WarningSettings$Thresholds"
+    }
+  ],
+  "hints": []
+}

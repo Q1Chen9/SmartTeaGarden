@@ -1,0 +1,191 @@
+[
+  {
+    "category": "tea-sales-quarterly",
+    "product_name": "西湖龙井",
+    "sales_quantity": 4680,
+    "sales_amount": 702000.00,
+    "region": "浙江省",
+    "channel": "综合渠道",
+    "sale_date": "2024-09-30"
+  },
+  {
+    "category": "tea-sales-quarterly",
+    "product_name": "碧螺春",
+    "sales_quantity": 3250,
+    "sales_amount": 455000.00,
+    "region": "江苏省",
+    "channel": "综合渠道",
+    "sale_date": "2024-09-30"
+  },
+  {
+    "category": "tea-sales-quarterly",
+    "product_name": "铁观音",
+    "sales_quantity": 2890,
+    "sales_amount": 376700.00,
+    "region": "福建省",
+    "channel": "综合渠道",
+    "sale_date": "2024-09-30"
+  },
+  {
+    "category": "tea-sales-yearly",
+    "product_name": "西湖龙井",
+    "sales_quantity": 18720,
+    "sales_amount": 2808000.00,
+    "region": "全国",
+    "channel": "综合渠道",
+    "sale_date": "2024-12-31"
+  },
+  {
+    "category": "tea-sales-yearly",
+    "product_name": "碧螺春",
+    "sales_quantity": 13000,
+    "sales_amount": 1820000.00,
+    "region": "全国",
+    "channel": "综合渠道",
+    "sale_date": "2024-12-31"
+  },
+  {
+    "category": "tea-sales-yearly",
+    "product_name": "铁观音",
+    "sales_quantity": 11560,
+    "sales_amount": 1506800.00,
+    "region": "全国",
+    "channel": "综合渠道",
+    "sale_date": "2024-12-31"
+  },
+  {
+    "category": "tea-sales-daily",
+    "product_name": "西湖龙井",
+    "sales_quantity": 52,
+    "sales_amount": 7800.00,
+    "region": "浙江省杭州市",
+    "channel": "天猫旗舰店",
+    "sale_date": "2024-12-15"
+  },
+  {
+    "category": "tea-sales-daily",
+    "product_name": "碧螺春",
+    "sales_quantity": 36,
+    "sales_amount": 5040.00,
+    "region": "江苏省苏州市",
+    "channel": "京东旗舰店",
+    "sale_date": "2024-12-15"
+  },
+  {
+    "category": "tea-sales-daily",
+    "product_name": "黄山毛峰",
+    "sales_quantity": 28,
+    "sales_amount": 3360.00,
+    "region": "安徽省黄山市",
+    "channel": "线下专卖店",
+    "sale_date": "2024-12-15"
+  },
+  {
+    "category": "tea-sales-customer",
+    "product_name": "VIP客户",
+    "sales_quantity": 850,
+    "sales_amount": 255000.00,
+    "region": "全国",
+    "channel": "会员专享",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-customer",
+    "product_name": "普通客户",
+    "sales_quantity": 3200,
+    "sales_amount": 384000.00,
+    "region": "全国",
+    "channel": "标准渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-customer",
+    "product_name": "企业客户",
+    "sales_quantity": 1200,
+    "sales_amount": 180000.00,
+    "region": "全国",
+    "channel": "企业采购",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-revenue-analysis",
+    "product_name": "高端产品线",
+    "sales_quantity": 1200,
+    "sales_amount": 360000.00,
+    "region": "一线城市",
+    "channel": "精品店",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-revenue-analysis",
+    "product_name": "中端产品线",
+    "sales_quantity": 3800,
+    "sales_amount": 456000.00,
+    "region": "二线城市",
+    "channel": "商超渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-revenue-analysis",
+    "product_name": "经济产品线",
+    "sales_quantity": 5200,
+    "sales_amount": 312000.00,
+    "region": "三四线城市",
+    "channel": "电商平台",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-market-share",
+    "product_name": "西湖龙井",
+    "sales_quantity": 4500,
+    "sales_amount": 675000.00,
+    "region": "绿茶市场",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-market-share",
+    "product_name": "铁观音",
+    "sales_quantity": 3200,
+    "sales_amount": 416000.00,
+    "region": "乌龙茶市场",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-market-share",
+    "product_name": "普洱茶",
+    "sales_quantity": 2800,
+    "sales_amount": 420000.00,
+    "region": "黑茶市场",
+    "channel": "全渠道",
+    "sale_date": "2024-12-01"
+  },
+  {
+    "category": "tea-sales-forecast",
+    "product_name": "西湖龙井预测",
+    "sales_quantity": 5200,
+    "sales_amount": 780000.00,
+    "region": "浙江省",
+    "channel": "综合预测",
+    "sale_date": "2025-01-31"
+  },
+  {
+    "category": "tea-sales-forecast",
+    "product_name": "碧螺春预测",
+    "sales_quantity": 3600,
+    "sales_amount": 504000.00,
+    "region": "江苏省",
+    "channel": "综合预测",
+    "sale_date": "2025-01-31"
+  },
+  {
+    "category": "tea-sales-forecast",
+    "product_name": "铁观音预测",
+    "sales_quantity": 3100,
+    "sales_amount": 403000.00,
+    "region": "福建省",
+    "channel": "综合预测",
+    "sale_date": "2025-01-31"
+  }
+]
